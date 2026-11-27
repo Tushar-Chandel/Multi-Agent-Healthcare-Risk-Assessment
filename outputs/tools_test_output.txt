@@ -1,0 +1,3 @@
+predict_diabetes {'disease': 'diabetes', 'risk': 0.0, 'level': 'low', 'hba1c_provided': False}
+predict_cvd {'disease': 'cardiovascular disease', 'risk': 0.609, 'level': 'high'}
+predict_obesity {'disease': 'obesity', 'lifestyle_predicted_category': 'Obesity_Type_II', 'risk': 0.868, 'level': 'high', 'current_bmi': 29.75}

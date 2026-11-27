@@ -1,0 +1,88 @@
+================================================================
+STEP 1  EXTRACTION FROM PDF: sample_reports/sample_lab_report.pdf
+================================================================
+  method: rules
+
+Values extracted from the report
+----------------------------------------------------------------
+  age                              45
+  gender                           Male
+  height_cm                        172.0
+  weight_kg                        88.0
+  systolic_bp                      138
+  diastolic_bp                     88
+  glucose_mg_dl                    118.0
+  cholesterol_mg_dl                220.0
+  hba1c                            5.9
+  has_hypertension                 False
+  has_heart_disease                False
+  family_history_overweight        True
+  smoking                          former
+  alcohol                          Sometimes
+  physical_activity                1
+  frequent_high_calorie_food       True
+  vegetables_frequency             2
+  main_meals_per_day               3
+  snacking                         Frequently
+  water_intake                     1
+  monitors_calories                False
+  screen_time                      2
+  transport                        Automobile
+
+================================================================
+STEP 2  INPUT FED TO EACH ML MODEL
+================================================================
+  Derived BMI: 29.75
+
+Diabetes model input
+----------------------------------------------------------------
+  age                              45
+  hypertension                     0
+  heart_disease                    0
+  bmi                              29.75
+  HbA1c_level                      5.9
+  blood_glucose_level              118.0
+  gender                           Male
+  smoking_history                  former
+
+CVD model input
+----------------------------------------------------------------
+  age                              45
+  bmi                              29.75
+  ap_hi                            138
+  ap_lo                            88
+  cholesterol                      2
+  gluc                             2
+  smoke                            0
+  alco                             1
+  active                           1
+  gender                           Male
+
+Obesity model input
+----------------------------------------------------------------
+  Age                              45
+  FCVC                             2
+  NCP                              3
+  CH2O                             1
+  FAF                              1
+  TUE                              2
+  Gender                           Male
+  family_history_with_overweight   yes
+  FAVC                             yes
+  CAEC                             Frequently
+  SMOKE                            no
+  SCC                              no
+  CALC                             Sometimes
+  MTRANS                           Automobile
+
+================================================================
+STEP 3  ML MODEL PREDICTIONS
+================================================================
+  diabetes                   risk 0.000   level LOW
+  cardiovascular disease     risk 0.609   level HIGH
+  obesity                    risk 0.146   level LOW  (lifestyle category: Overweight_Level_II)
+
+================================================================
+STEP 4  RISK CORRELATION
+================================================================
+  adjusted CVD risk: 0.609   overall risk: 0.466

@@ -1,0 +1,17 @@
+{
+  "features": [
+    "age",
+    "hypertension",
+    "heart_disease",
+    "bmi",
+    "HbA1c_level",
+    "blood_glucose_level",
+    "gender",
+    "smoking_history"
+  ],
+  "metrics": {
+    "roc_auc": 0.9748,
+    "accuracy": 0.899,
+    "f1": 0.6534
+  }
+}

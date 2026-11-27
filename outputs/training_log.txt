@@ -1,0 +1,47 @@
+diabetes: 100000 -> 79444 rows | positive rate 0.106
+cardio: 70000 -> 67873 rows | positive rate 0.497
+obesity: 2111 -> 2087 rows | classes: 7
+
+===== DIABETES =====
+              precision    recall  f1-score   support
+
+           0      0.987     0.899     0.941     14209
+           1      0.513     0.900     0.653      1680
+
+    accuracy                          0.899     15889
+   macro avg      0.750     0.899     0.797     15889
+weighted avg      0.937     0.899     0.911     15889
+
+{'roc_auc': 0.9748, 'accuracy': 0.899, 'f1': 0.6534}
+saved models/diabetes.pkl
+
+===== CVD =====
+              precision    recall  f1-score   support
+
+           0      0.722     0.777     0.749      6824
+           1      0.756     0.698     0.726      6751
+
+    accuracy                          0.738     13575
+   macro avg      0.739     0.737     0.737     13575
+weighted avg      0.739     0.738     0.737     13575
+
+{'roc_auc': 0.8045, 'accuracy': 0.7376, 'f1': 0.7256}
+saved models/cvd.pkl
+
+===== OBESITY =====
+                     precision    recall  f1-score   support
+
+Insufficient_Weight      0.828     0.906     0.865        53
+      Normal_Weight      0.577     0.526     0.550        57
+ Overweight_Level_I      0.639     0.709     0.672        55
+Overweight_Level_II      0.696     0.672     0.684        58
+     Obesity_Type_I      0.806     0.714     0.758        70
+    Obesity_Type_II      0.846     0.917     0.880        60
+   Obesity_Type_III      0.984     0.969     0.977        65
+
+           accuracy                          0.775       418
+          macro avg      0.768     0.773     0.769       418
+       weighted avg      0.774     0.775     0.773       418
+
+{'accuracy': 0.7751, 'macro_f1': 0.7695}
+saved models/obesity.pkl

@@ -1,0 +1,19 @@
+{
+  "features": [
+    "age",
+    "bmi",
+    "ap_hi",
+    "ap_lo",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active",
+    "gender"
+  ],
+  "metrics": {
+    "roc_auc": 0.8045,
+    "accuracy": 0.7376,
+    "f1": 0.7256
+  }
+}
